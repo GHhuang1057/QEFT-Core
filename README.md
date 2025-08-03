@@ -1,5 +1,15 @@
 # QEFT Core
-# 目前bug非常多。且功能十分不完善，请勿使用
+<div align="center">
+  <img src="QEFT.png" width="200" alt="QEFT Core">
+  <h1>QEFT Core</h1>
+  <p>Qcom Edl Flash Tool - Core</p>
+  <a href="https://www.gnu.org/licenses/gpl-3.0">
+    <img src="https://img.shields.io/badge/License-GPLv3-blue.svg" alt="GPL v3">
+  </a>
+</div>
+
+- Qcom Edl Flash Tool - Core
+# 目前bug非常多。且功能十分不完善，请勿使用，正在努力维护完善中
 使用fh_loader,更加便捷的调用
 已经完成的功能：
 - 刷入镜像
